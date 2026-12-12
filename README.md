@@ -123,7 +123,15 @@ REST API · Role-based access · JWT authentication
 
 **CONTRIBUTION ACTIVITY**
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=GharibHussain&bg_color=0D0B16&color=C4B5FD&line=8B5CF6&point=C4B5FD&area=true&hide_border=true" />
+**CONTRIBUTION ACTIVITY**
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GharibHussain&theme=tokyonight"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
+</p>
 
 **CONTRIBUTION SNAKE**
 
