@@ -1,14 +1,24 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0E1015,35:141920,70:222B35,100:806B50&height=190&section=header&text=GHARIB%20HUSSAIN&fontSize=60&fontColor=FBFBF9&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER%20%7C%20MOBILE%20DEVELOPER&descSize=12&descAlignY=60&descColor=D2CEC7)
+<div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=B89A70&center=true&vCenter=true&width=600&lines=Engineering+ideas+into+reality.;Building+for+web+and+mobile.;Designing+systems.+Writing+clean+code.;Always+learning.+Always+building.)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0B16,50:211044,100:6D28D9&height=190&section=header&text=GHARIB%20HUSSAIN&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER%20%7C%20MOBILE%20DEVELOPER&descSize=12&descAlignY=60&descColor=C4B5FD" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B89A70?style=flat-square&logo=linkedin&logoColor=0E1015)](https://www.linkedin.com/in/gharib-hussain-amiri/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-4D8FB8?style=flat-square&logo=github&logoColor=0E1015)](https://github.com/GharibHussain)
-![Profile Views](https://komarev.com/ghpvc/?username=GharibHussain&style=flat-square&color=293440&label=PROFILE+VIEWS)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Engineering+ideas+into+reality.;Building+for+web+and+mobile.;Designing+systems.+Writing+clean+code.;Always+learning.+Always+building." />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/gharib-hussain-amiri/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/GharibHussain">
+<img src="https://img.shields.io/badge/GitHub-Follow-8B5CF6?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=GharibHussain&style=flat-square&color=7C3AED&label=PROFILE+VIEWS"/>
+
+</div>
 
 ---
 
-## `01` / ABOUT
+### `01` / ABOUT
 
 Software developer educated in Finland, passionate about building modern applications and engineering reliable software solutions.
 
@@ -18,33 +28,43 @@ I enjoy working across the entire development lifecycle — from intuitive inter
 
 ---
 
-## `02` / TECHNOLOGIES
+### `02` / TECHNOLOGIES
+
+<div align="center">
 
 **LANGUAGES**
 
-![Languages](https://skillicons.dev/icons?i=java,js,ts,python,c,cpp,kotlin&theme=dark)
+<img src="https://skillicons.dev/icons?i=java,js,ts,python,c,cpp,kotlin&theme=dark"/>
 
 **FRONTEND & MOBILE**
 
-![Frontend and Mobile](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,materialui,androidstudio&theme=dark)
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,materialui,androidstudio&theme=dark"/>
 
 **BACKEND & DATABASES**
 
-![Backend and Databases](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis&theme=dark)
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis&theme=dark"/>
 
 **DEVOPS & TOOLS**
 
-![DevOps and Tools](https://skillicons.dev/icons?i=docker,kubernetes,azure,linux,bash,nginx,githubactions,git,github,postman&theme=dark)
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,azure,linux,bash,nginx,githubactions,git,github,postman&theme=dark"/>
 
-Testing: Jest · Vitest · Supertest · Testing Library
+</div>
 
-Infrastructure: Docker Compose · CI/CD · Swagger / OpenAPI
+<p align="center">
+<sub>Testing: Jest · Vitest · Supertest · Testing Library</sub>
+<br/>
+<sub>Infrastructure: Docker Compose · CI/CD · Swagger / OpenAPI</sub>
+</p>
 
 ---
 
-## `03` / SELECTED PROJECTS
+### `03` / SELECTED PROJECTS
 
-### 01. Equipment Reservation System
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01. Equipment Reservation System**
 
 Full-stack equipment reservation and management platform.
 
@@ -52,7 +72,10 @@ Full-stack equipment reservation and management platform.
 
 Automated testing · JWT · Database engineering
 
-### 02. Cultural Association Platform
+</td>
+<td width="50%" valign="top">
+
+**02. Cultural Association Platform**
 
 Multilingual community and membership management platform.
 
@@ -60,7 +83,12 @@ Multilingual community and membership management platform.
 
 RTL support · Authentication · Membership management
 
-### 03. Nail Studio Ideal
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+**03. Nail Studio Ideal**
 
 Full-stack appointment booking and management system.
 
@@ -68,50 +96,58 @@ Full-stack appointment booking and management system.
 
 REST API · Authentication · Role-based access
 
-### 04. Luontopeli
+</td>
+</tr>
+</table>
 
-Android nature exploration application for recording discoveries and tracking outdoor activities.
+<div align="center">
 
-`Kotlin` `Jetpack Compose` `Room` `Hilt`
+<a href="https://github.com/GharibHussain?tab=repositories">EXPLORE ALL PROJECTS →</a>
 
-GPS tracking · CameraX · ML Kit · Offline-first architecture
-
-[View Project →](https://github.com/GharibHussain/Luontopeli)
-
-### 05. Fitness App
-
-Android fitness tracking application developed as a group project.
-
-`Kotlin` `Jetpack Compose` `Room` `DataStore`
-
-Workout tracking · GPS routes · Step counter · Statistics · Authentication
-
-[View Project →](https://github.com/Mobiilikehitysprojekti-2026/fitness-app)
-
-[**EXPLORE ALL PROJECTS →**](https://github.com/GharibHussain?tab=repositories)
+</div>
 
 ---
 
-## `04` / GITHUB STATISTICS
+### `04` / GITHUB STATISTICS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GharibHussain&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0E1015&title_color=B89A70&text_color=D2CEC7&icon_color=4D8FB8)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GharibHussain&layout=compact&langs_count=8&hide_border=true&bg_color=0E1015&title_color=B89A70&text_color=D2CEC7)
+<!-- Includes private contribution counts when sharing is enabled -->
 
-![GitHub Streak](https://streak-stats.demolab.com?user=GharibHussain&theme=dark&hide_border=true&background=0E1015&ring=B89A70&fire=4D8FB8&currStreakLabel=B89A70&sideLabels=D2CEC7&currStreakNum=FBFBF9&sideNums=FBFBF9&dates=A2A39E)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=GharibHussain&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D0B16&title_color=C4B5FD&text_color=CBD5E1&icon_color=A78BFA"/>
 
-### CONTRIBUTION ACTIVITY
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GharibHussain&layout=compact&langs_count=8&hide_border=true&bg_color=0D0B16&title_color=C4B5FD&text_color=CBD5E1"/>
 
-![Contribution Activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GharibHussain&theme=github_dark)
+<br/><br/>
 
-### CONTRIBUTION SNAKE
+<img width="75%" src="https://streak-stats.demolab.com?user=GharibHussain&theme=tokyonight&hide_border=true&background=0D0B16&ring=A78BFA&fire=8B5CF6&currStreakLabel=C4B5FD"/>
 
-![Contribution Snake](https://raw.githubusercontent.com/GharibHussain/GharibHussain/output/github-contribution-grid-snake-dark.svg)
+</div>
+
+**CONTRIBUTION ACTIVITY**
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GharibHussain&theme=tokyonight" alt="GitHub contribution summary"/>
+
+</div>
+
+**CONTRIBUTION SNAKE**
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/GharibHussain/GharibHussain/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
+
+</div>
 
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:806B50,40:293440,100:0E1015&height=100&section=footer)
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:0D0B16&height=100&section=footer"/>
 
 **BUILD · LEARN · CREATE · REPEAT**
 
-*Designed with curiosity and built with passion. 🇫🇮*
+<sub>Designed with curiosity and built with passion. 🇫🇮</sub>
+
+</div>
