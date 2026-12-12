@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0B16,50:211044,100:6D28D9&height=190&section=header&text=GHARIB HUSSAIN&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER%20%7C%20MOBILE%20DEVELOPER&descSize=12&descAlignY=60&descColor=C4B5FD" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0B16,50:211044,100:6D28D9&height=190&section=header&text='GHARIB HUSSAIN'&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER%20%7C%20MOBILE%20DEVELOPER&descSize=12&descAlignY=60&descColor=C4B5FD" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Engineering+ideas+into+reality.;Building+for+web+and+mobile.;Designing+systems.+Writing+clean+code.;Always+learning.+Always+building." />
 
