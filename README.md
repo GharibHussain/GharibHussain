@@ -127,7 +127,13 @@ REST API · Role-based access · JWT authentication
 
 **CONTRIBUTION SNAKE**
 
-<img width="100%" src="https://raw.githubusercontent.com/GharibHussain/GharibHussain/output/github-contribution-grid-snake-dark.svg" />
+<p align="center">
+  <img
+    src="https://github.com/GharibHussain/GharibHussain/raw/refs/heads/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
 
 </div>
 
